@@ -2,7 +2,6 @@
 
 ### ✔️ Session 유무에 따라 Header 정보 변경
 - 로그인 상태가 아닐 때는 header에 로그인 버튼을 보이고, 로그인 상태일 때는 Session ID / 로그아웃 버튼이 보이도록 한다.
-- 로그아웃 버튼을 클릭하여 로그아웃을 했을 때 기존에 보고 있던 페이지를 유지한다.
 
 #### 💻 code
 <details>
@@ -28,7 +27,7 @@
 #### 📷 View
 <details>
     <summary>로그인/로그아웃 Image</summary>
-<img alt="로그인로그아웃" src="https://user-images.githubusercontent.com/106582252/210175305-230f3277-9218-4481-b7e4-19f74205d28e.gif"></img>
+<img alt="로그인로그아웃" src="https://user-images.githubusercontent.com/106582252/210176896-0d30211a-f29e-4551-8a48-d6bc051be892.png"></img>
 </details>
 
 ### ✔️ 영화진흥위원회 박스오피스 API를 활용하여 박스오피스 순위 출력
